@@ -289,9 +289,21 @@ rule-providers:
     path: ./Provider/RuleSet/BiliBili/BiliBili.yaml
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml
     interval: 86400
+
+  MeiTuan:
+    type: http
+    behavior: classical
+    path: ./Provider/RuleSet/MeiTuan/MeiTuan.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml
+    interval: 86400
     
   
 rules:
+    # 美团系应用直连；须排在 HTTPDNS 拦截之前
+    - RULE-SET,MeiTuan,DIRECT
+    - DOMAIN,dnspod.meituan.httpdns.qcloud.com,DIRECT
+    - DOMAIN,dnspod.meituan.httpdns.start.qcloud.com,DIRECT
+
      # 保留现有的 B 站 HTTPDNS 拦截
     # - DOMAIN,httpdns.bilivideo.com,REJECT
 

@@ -186,6 +186,13 @@ const ykk = {
       "url": "https://raw.githubusercontent.com/HotKids/Rules/master/Clash/RuleSet/Unbreak.yaml",
       "interval": 86400
     },
+    "MeiTuan": {
+      "type": "http",
+      "behavior": "classical",
+      "path": "./Provider/RuleSet/MeiTuan/MeiTuan.yaml",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
+      "interval": 86400
+    },
     "HTTPDNS": {
       "type": "http",
       "behavior": "classical",
@@ -428,6 +435,9 @@ const ykk = {
     }
   },
   "rules": [
+    "RULE-SET,MeiTuan,DIRECT",
+    "DOMAIN,dnspod.meituan.httpdns.qcloud.com,DIRECT",
+    "DOMAIN,dnspod.meituan.httpdns.start.qcloud.com,DIRECT",
     "DOMAIN-KEYWORD,bilivideo,DIRECT",
     "DOMAIN-SUFFIX,chat.bilibili.com,DIRECT",
     "DOMAIN-SUFFIX,live.bilibili.com,DIRECT",

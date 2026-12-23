@@ -498,6 +498,7 @@ const ykk = {
     "DOMAIN-SUFFIX,gamer.com.tw,动画疯",
     "DOMAIN-SUFFIX,download.pytorch.org,科研",
     "DOMAIN-SUFFIX,wandb.ai,科研",
+    "DOMAIN-SUFFIX,artificialanalysis.ai,科研",
     "DOMAIN-KEYWORD,acm,科研",
     "DOMAIN-SUFFIX,ieeexplore.ieee.org,科研",
     "DOMAIN-KEYWORD,ieee,科研",
